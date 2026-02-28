@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TRPO12")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00889f83ed4825f3bbbc283928436acb4fbed838")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c97d9f5f86a946dd762c77e608e672dc0e060428")]
 [assembly: System.Reflection.AssemblyProductAttribute("TRPO12")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TRPO12")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

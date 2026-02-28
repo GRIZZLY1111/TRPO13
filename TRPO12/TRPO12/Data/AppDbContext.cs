@@ -27,7 +27,7 @@ namespace TRPO12.Data
             modelBuilder.Entity<User>()
             .HasOne(s => s.UserProfile)
             .WithOne(ps => ps.User)
-            .HasForeignKey<UserProfile>(ps => ps.Id);
+            .HasForeignKey<UserProfile>(ps => ps.UserId);
 
             modelBuilder.Entity<Role>()
                 .HasMany(g=>g.Users)

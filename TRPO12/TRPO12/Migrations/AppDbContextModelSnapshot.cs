@@ -79,7 +79,10 @@ namespace TRPO12.Migrations
             modelBuilder.Entity("TRPO12.Models.UserProfile", b =>
                 {
                     b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
                         .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("AvatarUrl")
                         .IsRequired()
@@ -96,7 +99,13 @@ namespace TRPO12.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
 
                     b.ToTable("UserProfiles");
                 });
@@ -116,7 +125,7 @@ namespace TRPO12.Migrations
                 {
                     b.HasOne("TRPO12.Models.User", "User")
                         .WithOne("UserProfile")
-                        .HasForeignKey("TRPO12.Models.UserProfile", "Id")
+                        .HasForeignKey("TRPO12.Models.UserProfile", "UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
